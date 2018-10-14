@@ -1,0 +1,32 @@
+The aim of this wiki is to collate information on development of VirES, focussing on viresclient, and to provide guidance on contribution. This is the dev counterpart to the user-focused documentation on [readthedocs](https://viresclient.readthedocs.io).
+
+VirES comprises three main components: the server; the web client; the python client. There is overlap between these, so discussion of development on viresclient will also involve the other components.
+
+### Vision of viresclient
+> I would like viresclient itself to not be specific to individual missions and research domains, i.e. that it supports any VirES server - which today means "VirES for Swarm" and "VirES for Aeolus" (not yet implemented). This means that additional features should be kept minimal, focusing on generic data access and simple plots to inspect the data. Dependencies should be kept minimal so as to limit the complexity and promote maintainability. Other packages will be built on top of viresclient to provide domain-specific functionality, so it is important to keep viresclient simple and reliable. I expect that viresclient will frequently be used within Jupyter notebooks, but also within processing chains and Python-based web services, so this should be kept in mind when designing interfaces.
+
+See also: [blog post](https://eox.at/2018/10/building-a-python-interface-to-vires/), [Swarm DQW presentation](https://github.com/smithara/viresclient_examples/blob/master/viresclient_SwarmDQW8.pdf)
+
+#### viresclient dependencies
+- Jinja2: renders XML templates that form WPS requests
+- tqdm: for progress bars
+- [cdflib](https://github.com/MAVENSDC/cdflib): pure python access to CDF files
+- pandas, xarray, tables
+
+### Wider usage of viresclient
+To demonstrate usage of viresclient and to help spread ideas and code recipes within the research community, I have set up a [repository](https://github.com/smithara/viresclient_examples) to act as a kind of cookbook. I hope people will submit modifications and additions, or maintain their own repositories which I will gladly link to from the documentation. This should also serve to prototype and identify new features that could be added to VirES (in the client, the server, or web client).
+
+There are many possibilities for applications that can be built using viresclient to provide easy data access. To start with:
+- a geomagnetic field modelling library
+  - typical data filtering routines
+  - multiple options for SHA
+  - tools to analyse field models, e.g. power spectra plots etc.
+  - [eoxmagmod](https://github.com/ESA-VirES/MagneticModel) and chaospy are good places to start
+    - it would be useful to refactor eoxmagmod to make it easily installable, and to document it
+- FAC calculation
+
+These packages would be separate from but affiliated with viresclient: they depend on viresclient, but can also use other tools.
+
+***
+
+The [SunPy](https://github.com/sunpy) project is a good example of how to manage this project as it grows and I will continue to investigate management processes we could adopt.
