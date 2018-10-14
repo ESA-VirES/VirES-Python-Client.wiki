@@ -2,6 +2,8 @@ The aim of this wiki is to collate information on development of VirES, focussin
 
 VirES comprises three main components: the server; the web client; the python client. There is overlap between these, so discussion of development on viresclient will also involve the other components.
 
+The [SunPy](https://github.com/sunpy) project is a good example of how to manage this project as it grows and I will continue to investigate management processes we could adopt.
+
 ### Vision of viresclient
 > I would like viresclient itself to not be specific to individual missions and research domains, i.e. that it supports any VirES server - which today means "VirES for Swarm" and "VirES for Aeolus" (not yet implemented). This means that additional features should be kept minimal, focusing on generic data access and simple plots to inspect the data. Dependencies should be kept minimal so as to limit the complexity and promote maintainability. Other packages will be built on top of viresclient to provide domain-specific functionality, so it is important to keep viresclient simple and reliable. I expect that viresclient will frequently be used within Jupyter notebooks, but also within processing chains and Python-based web services, so this should be kept in mind when designing interfaces.
 
@@ -29,4 +31,3 @@ These packages would be separate from but affiliated with viresclient: they depe
 
 ***
 
-The [SunPy](https://github.com/sunpy) project is a good example of how to manage this project as it grows and I will continue to investigate management processes we could adopt.
