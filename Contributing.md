@@ -1,4 +1,4 @@
-Read this if you want to contribute. Some ideas for what needs doing, and guidelines on how to do it.
+Read this if you want to contribute. Some ideas for what needs doing, and guidelines on how to do it. The first port of call should be the issue tracker, where more pressing specific issues are listed, and where you can make your own bug reports and feature requests.
 
 ***
 
