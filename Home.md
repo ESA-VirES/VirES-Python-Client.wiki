@@ -16,7 +16,7 @@ See also: [blog post](https://eox.at/2018/10/building-a-python-interface-to-vire
 - pandas, xarray, tables
 
 ### Wider usage of viresclient
-To demonstrate usage of viresclient and to help spread ideas and code recipes within the research community, I have set up a [repository](https://github.com/smithara/viresclient_examples) to act as a kind of cookbook. I hope people will submit modifications and additions, or maintain their own repositories which I will gladly link to from the documentation. This should also serve to prototype and identify new features that could be added to VirES (in the client, the server, or web client).
+To demonstrate usage of viresclient and to help spread ideas and code recipes within the research community, I have set up a [repository](https://github.com/smithara/viresclient_examples) of Jupyter notebooks to act as a kind of cookbook. I hope people will submit modifications and additions, or maintain their own repositories which I will gladly link to from the documentation. This should also serve to prototype and identify new features that could be added to VirES (in the client, the server, or web client).
 
 There are many possibilities for applications that can be built using viresclient to provide easy data access. To start with:
 - a geomagnetic field modelling library
