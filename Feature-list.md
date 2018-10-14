@@ -1,0 +1,1 @@
+This page is a list of possible features to be discussed, most likely the ones of broader scope. Where I consider them to be desired features, I will move them to the issue tracker.
