@@ -1,8 +1,19 @@
 This page is a list of possible features to be discussed, most likely the ones of broader scope. Where I consider them to be desired and specific features, I will move them to the issue tracker.
 
+### Currently agreed to be implemented on the server by ESA/DISC (i.e. upcoming possibilities for the client)
+- VIR-080: Handling user-provided CDF/CSV (upload and manipulation of it, enabling filtering with it etc.)
+- VIR-120: Polar Cap Products (PCP)
+- VIR-140: Customised models: Limiting range of Gauss coefficients used; grouping of models (e.g. MCO+MLI+MMA) for direct residual calculation
+- VIR-150: Arithmetic combination (+, -) of models
+- VIR-180: AMPS project
+- VIR-190: AEBS project
+- VIR-200: IPIR project
+- VIR-240: Source lineage, i.e. traceability of input files, see https://github.com/ESA-VirES/VirES-Python-Client/issues/17 and https://github.com/ESA-VirES/VirES-Python-Client/issues/3
+
 ### Generate automatic reports / quicklooks
 Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015,1,1))` that generate a quicklook figure. Or `SwarmRequest.report(product="AMPS")` that takes some time to run and gives something more detailed.
 - Related to requirements to visualise AEBS, IPIR, AOB, AMPS etc...
+- See example notebooks for prototypes of these
 - Could be used to feed a web service
 - Related to the "model explorer" concept
 - Could be used as part of validation reports
