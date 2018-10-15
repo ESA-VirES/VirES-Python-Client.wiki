@@ -11,6 +11,13 @@ The [SunPy](https://github.com/sunpy) project is a good example of how to manage
 ### Vision of viresclient
 > I would like viresclient itself to not be specific to individual missions and research domains, i.e. that it supports any VirES server - which today means "VirES for Swarm" and "VirES for Aeolus" (not yet implemented). This means that additional features should be kept minimal, focusing on generic data access and simple plots to inspect the data. Dependencies should be kept minimal so as to limit the complexity and promote maintainability. Other packages will be built on top of viresclient to provide domain-specific functionality, so it is important to keep viresclient simple and reliable. I expect that viresclient will frequently be used within Jupyter notebooks, but also within processing chains and Python-based web services, so this should be kept in mind when designing interfaces.
 
+### Aims
+- Users shouldn't need to know about file formats & original data/model organisation/implementation
+- Provide access to data structures which support analysis immediately (i.e. pandas etc.)
+- Make it easy to share analyses with others (i.e. share reproducible notebooks)
+- Flexible to easily work together with other libraries
+- Save researchers' time!
+
 See also: [blog post](https://eox.at/2018/10/building-a-python-interface-to-vires/), [Swarm DQW presentation](https://github.com/smithara/viresclient_examples/blob/master/viresclient_SwarmDQW8.pdf)
 
 #### viresclient dependencies
