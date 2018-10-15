@@ -1,6 +1,10 @@
+_Written by Ashley Smith_
+
+***
+
 The aim of this wiki is to collate information on development of VirES, focussing on viresclient, and to provide guidance on contribution. This is the dev counterpart to the user-focused documentation on [readthedocs](https://viresclient.readthedocs.io).
 
-VirES comprises three main components: the server; the web client; the python client. There is overlap between these, so discussion of development on viresclient will also involve the other components.
+VirES comprises three main components: the server; the web client; the python client. There is overlap between these, so discussion of development on viresclient will also involve the other components. Much of the work to be done is in response to formal requirements to EOX from ESA/DISC, so this will be carried out by EOX and will be identified as such. Other work is suitable for the wider community to provide - if there is a missing feature which you would like, please raise it on the GitHub issue tracker or otherwise get in touch. We can then discuss how to proceed with implementing it.
 
 The [SunPy](https://github.com/sunpy) project is a good example of how to manage this project as it grows and I will continue to investigate management processes we could adopt.
 
@@ -25,7 +29,7 @@ There are many possibilities for applications that can be built using viresclien
   - typical data filtering routines
   - multiple options for SHA
   - tools to analyse field models, e.g. power spectra plots etc.
-  - [eoxmagmod](https://github.com/ESA-VirES/MagneticModel) and chaospy are good places to start
+  - [eoxmagmod](https://github.com/ESA-VirES/MagneticModel), [SHTOOLS](https://shtools.oca.eu/shtools/), chaospy are good places to start
     - it would be useful to refactor eoxmagmod to make it easily installable, and to document it
 - FAC calculation
 
