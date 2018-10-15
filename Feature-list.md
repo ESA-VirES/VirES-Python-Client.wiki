@@ -7,6 +7,9 @@ Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015
 - Related to the "model explorer" concept
 - Could be used as part of validation reports
 
+### Built-in defaults for "cleaning"
+e.g. filtering by data quality flags, removing spikes. See cleaning in pysat: https://pysat.readthedocs.io/en/latest/new_instrument.html?#optional-routines
+
 ### Move to netCDF-CF data?
 I think it may be better to move to netCDF-CF formatted data, which would be built on the server as the output format. This would give easier and more unified access to metadata, and match with other missions (e.g. Aeolus). It would mean that xarray.Dataset can be used directly by the client to load and write data in a consistent way. This gives performance benefits when working with large datasets (the client translation from CDF to xarray.Dataset is slow) and would enable direct usage of dask to do more heavy work with datasets. A specification for this would need to be written.
 See: https://github.com/ESA-VirES/VirES-Python-Client/issues/3
