@@ -31,3 +31,12 @@ These packages would be separate from but affiliated with viresclient: they depe
 
 ***
 
+### Related projects
+- [pysat](https://github.com/rstoneback/pysat): access to and processing of data from many space science instruments
+  - It would be good to look into adding viresclient as a data source for pysat
+- [MagPySV](https://github.com/gracecox/MagPySV): access to and processing of geomagnetic ground observatory data
+- [GeomagPy](https://github.com/geomagpy/magpy): tools for processing ground observatory data
+- SpacePy
+- AstroPy (look into astropy.units)
+- SunPy
+- HelioPy
