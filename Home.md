@@ -29,7 +29,7 @@ There are many possibilities for applications that can be built using viresclien
   - typical data filtering routines
   - multiple options for SHA
   - tools to analyse field models, e.g. power spectra plots etc.
-  - [eoxmagmod](https://github.com/ESA-VirES/MagneticModel), [SHTOOLS](https://shtools.oca.eu/shtools/), chaospy are good places to start
+  - [eoxmagmod](https://github.com/ESA-VirES/MagneticModel), [SHTOOLS](https://shtools.oca.eu/shtools/), [ChaosMagPy](https://github.com/ancklo/ChaosMagPy) are good places to start
     - it would be useful to refactor eoxmagmod to make it easily installable, and to document it
 - FAC calculation
 
@@ -38,12 +38,16 @@ These packages would be separate from but affiliated with viresclient: they depe
 ***
 
 ### Related projects
+- [ChaosMagPy](https://github.com/ancklo/ChaosMagPy): Forward code to evaluate the CHAOS model
+- [pyAMPS](https://github.com/klaundal/pyAMPS): Forward code for the Average Magnetic field and Polar current System model
+- [swarmtoolkit](https://github.com/miktoki/swarmtoolkit)
 - [pysat](https://github.com/rstoneback/pysat): access to and processing of data from many space science instruments
   - It would be good to look into adding viresclient as a data source for pysat
-- [MagPySV](https://github.com/gracecox/MagPySV): access to and processing of geomagnetic ground observatory data
+- [MagPySV](https://github.com/gracecox/MagPySV): access to and processing of geomagnetic ground observatory data ([data access via BGS](https://github.com/willjbrown88/geomag_wdc_web_app_interface))
 - [GeomagPy](https://github.com/geomagpy/magpy): tools for processing ground observatory data
 - [SHTOOLS](https://shtools.oca.eu/shtools/)
-- SpacePy
-- AstroPy (look into astropy.units)
-- SunPy
-- HelioPy
+- [SpacePy](https://github.com/spacepy)
+- [AstroPy](https://github.com/astropy) (look into astropy.units)
+- [SunPy](https://github.com/sunpy)
+- [HelioPy](https://github.com/heliopython)
+- [apexpy](https://github.com/aburrell/apexpy), [aacgmv2](https://github.com/aburrell/aacgmv2), [ocbpy](https://github.com/aburrell/ocbpy)
