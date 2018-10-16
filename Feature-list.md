@@ -10,6 +10,9 @@ This page is a list of possible features to be discussed, most likely the ones o
 - VIR-200: IPIR project
 - VIR-240: Source lineage, i.e. traceability of input files, see https://github.com/ESA-VirES/VirES-Python-Client/issues/17 and https://github.com/ESA-VirES/VirES-Python-Client/issues/3
 
+### Misc. features that are in discussion/progress
+- Replacing authentication procedure; will provide a single sign-in for VirES
+
 ### Generate automatic reports / quicklooks
 Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015,1,1))` that generate a quicklook figure. Or `SwarmRequest.report(product="AMPS")` that takes some time to run and gives something more detailed.
 - Related to requirements to visualise AEBS, IPIR, AOB, AMPS etc...
@@ -20,6 +23,10 @@ Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015
 
 ### Built-in defaults for "cleaning"
 e.g. filtering by data quality flags, removing spikes, screening of particular problematic days. See cleaning in pysat: https://pysat.readthedocs.io/en/latest/new_instrument.html?#optional-routines
+
+### Fetching model parameters and other model analysis
+- Fetch the Gauss coefficients of models
+- Plotting power spectra etc., may be more suitable in a separate package, i.e. the geomagnetic field modelling package, with an appropriate interface between the two
 
 ### Demonstrate usage via CLI
 It should be possible to demo this using a bash script that saves a CDF (or other) file. Users can then modify this to get the data they need then run it as part of a pipeline where some other software loads the CDF (or other) file. I've never tried it.
