@@ -13,6 +13,10 @@ This page is a list of possible features to be discussed, most likely the ones o
 ### Misc. features that are in discussion/progress
 - Replacing authentication procedure; will provide a single sign-in for VirES
 
+### Addition of ACC and GOCE data
+- Need to look at the data structures
+- It may be more appropriate that the GOCE data is on a separate VirES server, or only the "Swarm-compatible" data is served by VirES for Swarm
+
 ### Generate automatic reports / quicklooks
 Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015,1,1))` that generate a quicklook figure. Or `SwarmRequest.report(product="AMPS")` that takes some time to run and gives something more detailed.
 - Related to requirements to visualise AEBS, IPIR, AOB, AMPS etc...
