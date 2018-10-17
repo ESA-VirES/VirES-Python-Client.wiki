@@ -15,3 +15,6 @@ These should be re-written in more detail some time.
 - To add to the environment in the future:
   - `source activate custom_location/py37` then use `conda` or `pip`
 - See: https://github.com/ESA-VirES/VirES-Python-Client/issues/12 regarding putting viresclient on conda
+
+### Instructions to set up for development
+...
