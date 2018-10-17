@@ -46,6 +46,7 @@ For field modelling, we need to be able to select data according to rules like:
 - "Kp<3 for selected time, and for the previous 3-hour window"
 - "|d/dt(RC)| < 3nT"
 - "Em < 0.8 mV/m, averaged over the past two hours from the 1-minute data"  (Em is a function of solar wind parameters)
+- Filtering by the size of the residual to a core field model (i.e. removing spikes)
 
 ### Further detail on variables
 A brief description of each variable is given in CDF files generated, but it would be good to include more details and point to a reference where suitable. (this should be done on the server)
