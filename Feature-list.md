@@ -10,6 +10,11 @@ This page is a list of possible features to be discussed, most likely the ones o
 - VIR-200: IPIR project
 - VIR-240: Source lineage, i.e. traceability of input files, see https://github.com/ESA-VirES/VirES-Python-Client/issues/17 and https://github.com/ESA-VirES/VirES-Python-Client/issues/3
 
+### Investigate adding viresclient as a data source for pysat
+See https://pysat.readthedocs.io/en/latest/new_instrument.html#
+
+For this it might be better to do it without needing a user account - some features of viresclient, i.e. only downloading, could be made available without requiring a user account?
+
 ### Misc. features that are in discussion/progress
 - Replacing authentication procedure; will provide a single sign-in for VirES
 
