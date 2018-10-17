@@ -1,5 +1,9 @@
 This page is a list of possible features to be discussed, most likely the ones of broader scope. Where I consider them to be desired and specific features, I will move them to the issue tracker.
 
+***
+
+# Upcoming features
+
 ### Currently agreed to be implemented on the server by ESA/DISC (i.e. upcoming possibilities for the client)
 - VIR-080: Handling user-provided CDF/CSV (upload and manipulation of it, enabling filtering with it etc.)
 - VIR-120: Polar Cap Products (PCP)
@@ -10,13 +14,17 @@ This page is a list of possible features to be discussed, most likely the ones o
 - VIR-200: IPIR project
 - VIR-240: Source lineage, i.e. traceability of input files, see https://github.com/ESA-VirES/VirES-Python-Client/issues/17 and https://github.com/ESA-VirES/VirES-Python-Client/issues/3
 
+### Misc. features that are in discussion/progress
+- Replacing authentication procedure; will provide a single sign-in for VirES
+
+***
+
+# Other desirable features
+
 ### Investigate adding viresclient as a data source for pysat
 See https://pysat.readthedocs.io/en/latest/new_instrument.html#
 
 For this it might be better to do it without needing a user account - some features of viresclient, i.e. only downloading, could be made available without requiring a user account?
-
-### Misc. features that are in discussion/progress
-- Replacing authentication procedure; will provide a single sign-in for VirES
 
 ### Addition of ACC and GOCE data
 - Need to look at the data structures
@@ -32,6 +40,12 @@ Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015
 
 ### Built-in defaults for "cleaning"
 e.g. filtering by data quality flags, removing spikes, screening of particular problematic days. See cleaning in pysat: https://pysat.readthedocs.io/en/latest/new_instrument.html?#optional-routines
+
+### Flexible filtering
+For field modelling, we need to be able to select data according to rules like "Kp<3 for selected time, and for the previous 3-hour window", "|d/dt(RC)| < 3nT".
+
+### Further detail on variables
+A brief description of each variable is given in CDF files generated, but it would be good to include more details and point to a reference where suitable. (this should be done on the server)
 
 ### Fetching model parameters and other model analysis
 - Fetch the Gauss coefficients of models
