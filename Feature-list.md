@@ -42,7 +42,10 @@ Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015
 e.g. filtering by data quality flags, removing spikes, screening of particular problematic days. See cleaning in pysat: https://pysat.readthedocs.io/en/latest/new_instrument.html?#optional-routines
 
 ### Flexible filtering
-For field modelling, we need to be able to select data according to rules like "Kp<3 for selected time, and for the previous 3-hour window", "|d/dt(RC)| < 3nT".
+For field modelling, we need to be able to select data according to rules like:
+- "Kp<3 for selected time, and for the previous 3-hour window"
+- "|d/dt(RC)| < 3nT"
+- "Em < 0.8 mV/m, averaged over the past two hours from the 1-minute data"  (Em is a function of solar wind parameters)
 
 ### Further detail on variables
 A brief description of each variable is given in CDF files generated, but it would be good to include more details and point to a reference where suitable. (this should be done on the server)
