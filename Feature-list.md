@@ -17,6 +17,9 @@ This page is a list of possible features to be discussed, most likely the ones o
 ### Misc. features that are in discussion/progress
 - Replacing authentication procedure; will provide a single sign-in for VirES
 
+### Minor features to add
+- Ability to provide start/end time for requests as ISO 8601 string as well as datetime object
+
 ***
 
 # Other desirable features
