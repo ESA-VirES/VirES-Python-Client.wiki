@@ -33,6 +33,11 @@ For this it might be better to do it without needing a user account - some featu
 - Need to look at the data structures
 - It may be more appropriate that the GOCE data is on a separate VirES server, or only the "Swarm-compatible" data is served by VirES for Swarm
 
+### Other useful variables / data
+- LTAN - local time of ascending node
+- Data in a choice of different coordinate systems: Geocentric (default), geodetic, SM, GSM ...
+- ...
+
 ### Generate automatic reports / quicklooks
 Built-in routines, like `SwarmRequest.quicklook(product="AMPS", day=dt.date(2015,1,1))` that generate a quicklook figure. Or `SwarmRequest.report(product="AMPS")` that takes some time to run and gives something more detailed.
 - Related to requirements to visualise AEBS, IPIR, AOB, AMPS etc...
