@@ -36,8 +36,8 @@ It might be possible to link the notebook repo directly into the viresclient doc
 - There are some unit tests but not many, so this should be extended
 - We need some automatic integration testing
   - Write tests that fetch all the data for a day and check that they can be converted to pandas/xarray and have some sensible output (maybe one test for each collection, with separate tests to check behaviour when fetching models)
-  - To do this on Travis, then either need to whitelist the Travis IP addresses, or do the authentication somehow (which would be better as it would allow testing that authentication is working)
-
+  - To do this on Travis, then either need to whitelist the Travis IP addresses, or do the authentication like this: https://docs.travis-ci.com/user/encryption-keys/
+    - The authentication method will be changing soon so I'll wait on that
 ***
 
 ### Overview of viresclient structure
