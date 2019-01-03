@@ -28,6 +28,8 @@ It might be possible to link the notebook repo directly into the viresclient doc
 - Use Google-style docstrings: http://www.sphinx-doc.org/en/stable/ext/example_google.html
   - (these are processed by the sphinx ext module napoleon)
 - Check docs locally with `cd docs; make clean; make html; firefox _build/html/index.html &`
+  - Requires some things: `conda install nbsphinx sphinx_rtd_theme`
+  - PDF creation is broken because of some Latex stuff in the example notebook
 
 ***
 
