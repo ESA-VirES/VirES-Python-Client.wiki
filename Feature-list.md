@@ -67,7 +67,7 @@ A brief description of each variable is given in CDF files generated, but it wou
 It should be possible to demo this using a bash script that saves a CDF (or other) file. Users can then modify this to get the data they need then run it as part of a pipeline where some other software loads the CDF (or other) file. I've never tried it.
 
 ### Move to netCDF-CF data?
-I think it may be better to move to netCDF-CF formatted data, which would be built on the server as the output format. This would give easier and more unified access to metadata, and match with other missions (e.g. Aeolus). It would mean that xarray.Dataset can be used directly by the client to load and write data in a consistent way. This gives performance benefits when working with large datasets (the client translation from CDF to xarray.Dataset is slow) and would enable direct usage of dask to do more heavy work with datasets. A specification for this would need to be written.
+I think it may be better to move to netCDF-CF (http://cfconventions.org/) formatted data, which would be built on the server as the output format. This would give easier and more unified access to metadata, and match with other missions (e.g. Aeolus). It would mean that xarray.Dataset can be used directly by the client to load and write data in a consistent way. This gives performance benefits when working with large datasets (the client translation from CDF to xarray.Dataset is slow) and would enable direct usage of dask to do more heavy work with datasets. A specification for this would need to be written.
 See: https://github.com/ESA-VirES/VirES-Python-Client/issues/3
 
 ### Do more with xarray
