@@ -8,6 +8,8 @@ VirES comprises three main components: the server; the web client; the python cl
 
 The [SunPy](https://github.com/sunpy) project is a good example of how to manage this project as it grows and I will continue to investigate management processes we could adopt.
 
+Follow progress within HelioPython (http://heliopython.org/meetings/), in particular about the possibility of viresclient as a data source for https://github.com/heliophysicsPy/helio_downloader and recommendation of using pycdf (https://github.com/spacepy/spacepy)
+
 ### Vision of viresclient
 > I would like viresclient itself to not be specific to individual missions and research domains, i.e. that it supports any VirES server - which today means "VirES for Swarm" and "VirES for Aeolus" (not yet implemented). This means that additional features should be kept minimal, focusing on generic data access and simple plots to inspect the data. Dependencies should be kept minimal so as to limit the complexity and promote maintainability. Other packages will be built on top of viresclient to provide domain-specific functionality, so it is important to keep viresclient simple and reliable. I expect that viresclient will frequently be used within Jupyter notebooks, but also within processing chains and Python-based web services, so this should be kept in mind when designing interfaces.
 
@@ -56,5 +58,5 @@ These packages would be separate from but affiliated with viresclient: they depe
 - [SpacePy](https://github.com/spacepy)
 - [AstroPy](https://github.com/astropy) (look into astropy.units)
 - [SunPy](https://github.com/sunpy)
-- [HelioPy](https://github.com/heliopython)
+- HelioPy (https://github.com/heliopython) (https://github.com/heliophysicsPy)
 - [apexpy](https://github.com/aburrell/apexpy), [aacgmv2](https://github.com/aburrell/aacgmv2), [ocbpy](https://github.com/aburrell/ocbpy)
