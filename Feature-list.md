@@ -18,7 +18,7 @@ This page is a list of possible features to be discussed, most likely the ones o
 - Replacing authentication procedure; will provide a single sign-in for VirES
 
 ### Minor features to add
-- 
+- Model validity windows (https://github.com/ESA-VirES/WebClient-Framework/blob/staging/app/templates/wps_getModelInfo.hbs)
 
 ***
 
