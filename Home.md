@@ -62,3 +62,8 @@ These packages would be separate from but affiliated with viresclient: they depe
 - [SunPy](https://github.com/sunpy)
 - HelioPy (https://github.com/heliopython) (https://github.com/heliophysicsPy)
 - [apexpy](https://github.com/aburrell/apexpy), [aacgmv2](https://github.com/aburrell/aacgmv2), [ocbpy](https://github.com/aburrell/ocbpy)
+
+***
+
+- [pangeo](http://pangeo.io/)
+  - examples using zarr, xarray, dask etc: https://github.com/pangeo-data/pangeo-example-notebooks
