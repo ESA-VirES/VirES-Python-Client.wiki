@@ -70,3 +70,4 @@ These packages would be separate from but affiliated with viresclient: they depe
   - Use their special binder at https://binder.pangeo.io/
     - Read about it: https://medium.com/pangeo/pangeo-meets-binder-2ea923feb34f
     - Add config to viresclient_examples repo: https://pangeo-binder.readthedocs.io/en/latest/
+    - Start using zarr http://xarray.pydata.org/en/stable/io.html#zarr
