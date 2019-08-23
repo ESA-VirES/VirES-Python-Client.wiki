@@ -51,14 +51,18 @@ It might be possible to link the notebook repo directly into the viresclient doc
 ### Packaging & distribution
 Currently on PyPI. I would also like to distribute on conda (this will require putting cdflib on conda too).
 
-Instructions for pushing a new release (only I can do this currently):
- 1. Make commits and `git push`
+Instructions for pushing a new release (only I can do the pyPI at the moment):
+ 1. Test locally...
     - Check tests with `pytest`
+    - Local pip editable pip install: `pip install -e .`
     - Check docs with `cd docs; make clean; make html; firefox _build/html/index.html &`
+2. Make commits and `git push`
     - Check installation and tests on Travis-CI
- 2. Mark the last commit with `git tag v0.2.0`
- 3. Push to the remote with `git push origin --tags`
- 4. Build package with `python setup.py sdist bdist_wheel`
- 5. Upload to pypi with `twine upload dist/*`
- 6. Log in to readthedocs, check the new version is enabled and set as default
- 7. Increment version number in `__init__.py` so that new commits go on the next version number
+    - Check latest docs build at https://viresclient.readthedocs.io
+3. Go to https://github.com/ESA-VirES/VirES-Python-Client/releases
+    - Tag with e.g. v0.4.0
+    - Make release
+4. Build package with `python setup.py sdist bdist_wheel`
+5. Upload to pypi with `twine upload dist/*`
+6. Increment version number in `__init__.py` so that new commits go on the next version number
+7. Check zenodo entry: https://doi.org/10.5281/zenodo.2554162
