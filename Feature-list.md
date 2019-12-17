@@ -7,18 +7,13 @@ This page is a list of possible features to be discussed, most likely the ones o
 ### Currently agreed to be implemented on the server by ESA/DISC (i.e. upcoming possibilities for the client)
 - VIR-080: Handling user-provided CDF/CSV (upload and manipulation of it, enabling filtering with it etc.)
 - VIR-120: Polar Cap Products (PCP)
-- VIR-140: Customised models: Limiting range of Gauss coefficients used; grouping of models (e.g. MCO+MLI+MMA) for direct residual calculation
-- VIR-150: Arithmetic combination (+, -) of models
 - VIR-180: AMPS project
 - VIR-190: AEBS project
 - VIR-200: IPIR project
-- VIR-240: Source lineage, i.e. traceability of input files, see https://github.com/ESA-VirES/VirES-Python-Client/issues/17 and https://github.com/ESA-VirES/VirES-Python-Client/issues/3
-
-### Misc. features that are in discussion/progress
-- Replacing authentication procedure; will provide a single sign-in for VirES
 
 ### Minor features to add
-- Model validity windows (https://github.com/ESA-VirES/WebClient-Framework/blob/staging/app/templates/wps_getModelInfo.hbs)
+- Check model name and time validity before making request?
+  - Need to parse the model expression, check each name availability, check requested data start/end time against model_info
 
 ***
 
