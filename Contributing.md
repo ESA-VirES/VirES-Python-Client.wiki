@@ -59,10 +59,12 @@ Instructions for pushing a new release (only I can do the pyPI at the moment):
 2. Make commits and `git push`
     - Check installation and tests on Travis-CI
     - Check latest docs build at https://viresclient.readthedocs.io
+    - Check version number (remove `-alpha`) in `viresclient/__init__.py` 
 3. Go to https://github.com/ESA-VirES/VirES-Python-Client/releases
     - Tag with e.g. v0.4.0
     - Make release
 4. Build package with `python setup.py sdist bdist_wheel`
 5. Upload to pypi with `twine upload dist/*`
 6. Increment version number in `__init__.py` so that new commits go on the next version number
+    - Append `-alpha` to the version number (e.g. `0.5.0-alpha`) to indicate pre-release
 7. Check zenodo entry: https://doi.org/10.5281/zenodo.2554162
