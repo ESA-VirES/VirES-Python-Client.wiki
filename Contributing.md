@@ -3,22 +3,7 @@ Read this if you want to contribute. Some ideas for what needs doing, and guidel
 ***
 
 ### Notebooks
-Submit to https://github.com/smithara/viresclient_examples or to your own repository. Keep dependencies simple so that anyone can reproduce them easily. Likewise, avoid using any locally stored data in the notebook, so that the notebook is reproducible by itself.
-- Update the notebooks already there with some plots, meaningful descriptive text
-- Define and write some standard notebooks, e.g. :
-  - Download dataset ABC, show some quicklooks
-  - Reproduce plots made in Swarm product validation reports
-  - Download and check *large* dataset XYZ, save locally. Load again later.
-    - Load local file XYZ with dask and show some heavy (but few lines of code) analysis
-  - Loading and merging dataframes produced from viresclient, pysat, magpysv, etc.
-  - Making animated figures
-
-##### Related links
-- https://scitools.org.uk/cartopy/docs/v0.15/gallery.html
-- http://xarray.pydata.org/en/stable/plotting.html
-- https://docs.dask.org/en/latest/
-
-It might be possible to link the notebook repo directly into the viresclient docs: http://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html
+- Refer to https://github.com/Swarm-DISC/Swarm_notebooks
 
 ***
 
