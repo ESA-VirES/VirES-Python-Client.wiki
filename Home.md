@@ -10,3 +10,5 @@ Aims:
 - Make it easy to share analyses with others (i.e. share reproducible notebooks)
 - Flexible to easily work together with other libraries
 - Save researchers' time!
+
+For more info, check https://hackmd.io/@swarm/dev/
