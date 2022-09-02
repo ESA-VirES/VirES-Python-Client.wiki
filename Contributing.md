@@ -18,6 +18,11 @@ pip install -e VirES-Python-Client/[dev]
   - `cd docs; make clean; make html; firefox _build/html/index.html &`
     (if you have sphinx installed and other deps in `pyproject.toml` - which can be obtained with `pip install -e .[docs]`)
   - Using nox: `nox -s docs`
+  - Using sphinx-autobuild
+    ```
+    pip install sphinx-autobuild
+    sphinx-autobuild docs docs/_build/html
+    ```
 
 ## Testing
 
