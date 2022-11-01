@@ -31,25 +31,29 @@ pip install -e VirES-Python-Client/[dev]
 
 ## Packaging & distribution
 
-Currently on PyPI. I would also like to distribute on conda (this will require putting cdflib on conda too?) - checkout https://github.com/conda-incubator/grayskull to create the recipe.
+Published on PyPI and conda-forge:
+1. The pip package is automatically built and pushed to PyPI when a release is made on GitHub.  
+  See https://github.com/ESA-VirES/VirES-Python-Client/blob/master/.github/workflows/publish.yml
+2. The conda-forge package will be built from the package on PyPI after a few hours through a PR opened automatically at https://github.com/conda-forge/viresclient-feedstock/
 
-Instructions for pushing a new release (only I can do the pyPI at the moment):
+Instructions for pushing a new release:
 1. Test locally...
     - Check tests with `pytest` and docs as above
-    - Check that correct version number is in `src/viresclient/__init__.py` 
-2. Open PR from feature branch to staging / to both staging and master if hotfix
+    - Check that correct version number is in `src/viresclient/__init__.py`
+    - Check that an entry is made in `docs/release_notes.rst`
+2. Open PR:
+   - a) from feature branch to staging
+   - b) from hotfix branch to master
+3. Check and merge PR:
     - GitHub Actions results should be green
     - Check docs build at https://viresclient.readthedocs.io
     - If all good: Merge staging branch to master
 3. Go to https://github.com/ESA-VirES/VirES-Python-Client/releases
     - Tag with e.g. v0.4.0 and make release
-    - (In future this will trigger the flit publish)
-4. Build package and publish it to pypi:
-   - Old:
-     - build: `python setup.py sdist bdist_wheel`
-     - upload: `twine upload dist/*`
-   - New: 
-     - In an isolated, untouched repo: `flit publish`
-5. Increment version number in `__init__.py` so that new commits go on the next version number
+    - Check the Action completes:  
+      https://github.com/ESA-VirES/VirES-Python-Client/actions/workflows/publish.yml
+    - Check the release on PyPI: https://pypi.org/project/viresclient/#history  
+      and wait for the PR on the conda-forge feedstock
+4. Increment version number in `__init__.py` so that new commits go on the next version number
     - Append `-alpha` to the version number (e.g. `0.5.0-alpha`) to indicate pre-release
-6. Check zenodo entry: https://doi.org/10.5281/zenodo.2554162
+5. Check zenodo entry: https://doi.org/10.5281/zenodo.2554162
